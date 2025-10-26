@@ -1,0 +1,245 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    background: var(--tg-theme-bg-color, #f5f5f5);
+    color: var(--tg-theme-text-color, #000);
+    padding: 0;
+    margin: 0;
+}
+
+#app {
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* Loading */
+#loading {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+}
+
+.loader {
+    border: 4px solid #f3f3f3;
+    border-top: 4px solid var(--tg-theme-button-color, #3498db);
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+/* Header */
+.header {
+    background: var(--tg-theme-button-color, #3498db);
+    color: white;
+    padding: 20px;
+    border-radius: 12px;
+    margin-bottom: 20px;
+}
+
+.header h1 {
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+.user-info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.balance {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+/* QR Code */
+.qr-section {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    text-align: center;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.qr-section h2 {
+    margin-bottom: 15px;
+    font-size: 18px;
+}
+
+#qrcode {
+    display: inline-block;
+    margin: 10px 0;
+}
+
+.hint {
+    color: #666;
+    font-size: 14px;
+    margin-top: 10px;
+}
+
+/* Stats */
+.stats {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.stat-card {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.stat-value {
+    font-size: 32px;
+    font-weight: bold;
+    color: var(--tg-theme-button-color, #3498db);
+    margin-bottom: 5px;
+}
+
+.stat-label {
+    color: #666;
+    font-size: 14px;
+}
+
+/* Section */
+.section {
+    margin-bottom: 20px;
+}
+
+.section h2 {
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+/* Rewards */
+.reward-card {
+    background: white;
+    padding: 15px;
+    border-radius: 12px;
+    margin-bottom: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.reward-title {
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.reward-description {
+    color: #666;
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+.reward-cost {
+    font-size: 16px;
+    color: var(--tg-theme-button-color, #3498db);
+    font-weight: bold;
+}
+
+.reward-category {
+    display: inline-block;
+    background: #f0f0f0;
+    padding: 4px 8px;
+    border-radius: 4px;
+    font-size: 12px;
+    margin-top: 5px;
+}
+
+/* Transactions */
+.transaction-card {
+    background: white;
+    padding: 15px;
+    border-radius: 12px;
+    margin-bottom: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.transaction-info {
+    flex: 1;
+}
+
+.transaction-type {
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.transaction-date {
+    color: #666;
+    font-size: 12px;
+}
+
+.transaction-store {
+    color: #999;
+    font-size: 12px;
+}
+
+.transaction-points {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.transaction-points.positive {
+    color: #27ae60;
+}
+
+.transaction-points.negative {
+    color: #e74c3c;
+}
+
+/* Empty state */
+.empty {
+    text-align: center;
+    color: #999;
+    padding: 20px;
+}
+
+/* Error */
+.error-message {
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.error-message h2 {
+    margin-bottom: 10px;
+}
+
+.error-message button {
+    margin-top: 20px;
+    padding: 12px 24px;
+    background: var(--tg-theme-button-color, #3498db);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.error {
+    color: #e74c3c;
+    text-align: center;
+    padding: 20px;
+}
